@@ -9,8 +9,6 @@ all:
 #  hosts:
 #    zimacube:
 #      ansible_host: 10.1.1.11
-#    beelink:
-#      ansible_host: 10.1.2.14
 virtual_machines:
   hosts:
     ubuntu:
