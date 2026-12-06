@@ -11,5 +11,5 @@ all:
 #      ansible_host: 10.1.1.11
 virtual_machines:
   hosts:
-    ubuntu:
-      ansible_host: 10.1.1.23
+    debian:
+      ansible_host: *.*.*.*
