@@ -13,8 +13,6 @@ virtual_machines:
   hosts:
     minecraft:
       ansible_host: 10.1.1.23
-    zabbix:
-      ansible_host: 10.1.1.24
 kubernetes:
   hosts:
     k3s-cp-01:

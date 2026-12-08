@@ -5,10 +5,6 @@ all:
     ansible_become: true
     ansible_become_method: sudo
     ansible_python_interpreter: /usr/bin/python3
-#bare_metal:
-#  hosts:
-#    zimacube:
-#      ansible_host: 10.1.1.11
 virtual_machines:
   hosts:
     debian:
