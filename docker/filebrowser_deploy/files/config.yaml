@@ -2,6 +2,9 @@
 # FileBrowser Quantum v2.x layout
 http:
   port: 8005
+  trustProxyHeaders: true
+  trustedProxies:
+    - "10.100.0.0/24"
 
 server:
   # Relative paths resolve from /home/filebrowser, so keep these absolute
@@ -27,5 +30,5 @@ auth:
     password:
       enabled: true
       minLength: 8
-      # Admin user defaults to "admin"; password comes from
-      # FILEBROWSER_ADMIN_PASSWORD in .env (vault)
+      # Admin password comes from FILEBROWSER_ADMIN_PASSWORD in .env (vault)
+      adminUsername: admin
